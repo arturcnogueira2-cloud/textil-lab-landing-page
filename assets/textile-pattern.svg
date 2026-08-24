@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" fill="#0E2338"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1">
+<path d="M0 20h240M0 60h240M0 100h240M0 140h240M0 180h240M0 220h240"/>
+<path d="M20 0v240M60 0v240M100 0v240M140 0v240M180 0v240M220 0v240"/>
+<path d="M0 0l240 240M-80 0l240 240M80 0l240 240"/>
+</g></svg>
